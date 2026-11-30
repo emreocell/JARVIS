@@ -273,7 +273,7 @@ Son yerel kontrolde:
 
 Emre Öcel
 
-- Website: https://emreocell.github.io
+- Website: https://emreocel.com
 - Instagram: https://www.instagram.com/emre.ocel/
 - LinkedIn: https://www.linkedin.com/in/emreocell/
 
